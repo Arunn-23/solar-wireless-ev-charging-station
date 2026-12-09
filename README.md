@@ -170,6 +170,6 @@ The RX coil on the EV picks up the field and induces an AC voltage. Four 1N5819 
 Released under the [MIT License](LICENSE).
 
 ## 👤 Author
-**YOUR_NAME**: [GitHub](https://github.com/YOUR_USERNAME)
+**Arunn-23**: [GitHub](https://github.com/Arunn-23)
 
 ⭐ If you found this project useful, please star the repo!
